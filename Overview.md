@@ -1,0 +1,1 @@
+This project is based on human pose estimation. MyYogaMate is a very useful project that can be used on a daily lifestyle. MyYogaMate detects the human yoga pose from a webcam and compare with the existing videos/images and show users whether the yoga pose is correct or not. It is surprisingly easier and simple to use. 
