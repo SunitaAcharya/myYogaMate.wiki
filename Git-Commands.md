@@ -21,7 +21,7 @@ git pull<br/>
 **For Submodule**<br/>
 cd myYogaMate/<br/>
 git submodule update --init --recursive --remote<br/>
-cd InferenceHelper<br/>
+cd InferenceHelper/<br/>
 sh third_party/download_prebuilt_libraries.sh<br/>
 
 **For help**<br/>
