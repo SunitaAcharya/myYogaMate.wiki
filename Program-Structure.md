@@ -7,7 +7,7 @@ There are four windows which are yoga pose menu, selected yoga pose, webcam and 
 <img src="https://github.com/SunitaAcharya/myYogaMate/blob/main/image/uml.png" width="800" height="600">
   </p>
 <br/>
-<br/>image_helper.cpp: It includes all the functions that can help the image_processor and image_show to implement their functions. For example,checking the image type, detecting the pressing key by users, resizing output windows, and showing remainder statement.
+<br/>image_helper.cpp: It includes all the functions that can help the image_processor and image_show to implement their functions. For example,checking the image type, detecting the key pressed by users, resizing output windows, and showing remainder statement.
 <br/>image_processor.cpp: Image processor can compare the pose of user with image. It includes the functions of initialisation, angle calculation and comparison, and drawing of joint points and lines.
 <br/>image_show.cpp: It focuses on showing the homepage, image window, and camera window in real time.
 <br/>pose_engine.cpp: It sets model information and input parameters for Tensor flow and return the result from Tensor flow.
