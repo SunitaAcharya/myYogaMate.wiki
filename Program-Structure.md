@@ -8,8 +8,8 @@ When running this application, there are three windows which are the yoga pose m
   </p>
 <br/>
 <br/>image_helper.cpp: It includes all the functions that can help the image_processor and image_show to implement their functions. For example,checking the image type (source_check function), detecting the key pressed by users (key_check function), resizing output windows (cv_resize function), and showing remainder statement (pose_alert function).
-<br/>image_processor.cpp: Image processor can compare the pose of user with image. It includes the functions of initialisation, angle calculation and comparison, and drawing of joint points and lines.
-<br/>image_show.cpp: It focuses on showing the homepage, image window, and camera window in real time.
+<br/>image_processor.cpp: Image processor can show the body keypoints and joint lines. Also, it can calculate and compare the pose of user with image. It includes the functions of initialisation, angle calculation and comparison, and drawing of joint points and lines.
+<br/>image_show.cpp: This part focuses on showing the homepage, image window, and camera window in real time.
 <br/>pose_engine.cpp: It sets model information and input parameters for Tensor flow and return the result from Tensor flow.
 
 <br/><br/>
@@ -17,9 +17,9 @@ When running this application, there are three windows which are the yoga pose m
 <img src="https://github.com/SunitaAcharya/myYogaMate/blob/main/image/incorrectPose1.png" width="800" height="400">
   </p>
 <br/>
-Here while comparing both the angles , when the angles doe not match with each other it shows red line on that particular part which means the pose of that part is not correct. Hence the pose is incorrect.
+Here while comparing both the angles , when the angles doe not match with each other it shows red line on that particular part. The red line means the pose of that part is not correct. Hence the pose is incorrect.
 <br/>
   <p align="center">
 <img src="https://github.com/SunitaAcharya/myYogaMate/blob/main/image/correctPose1.png" width="800" height="400">
   </p>
-In this image all the part of the human pose is showing green which means all the angles are matched and hence the pose is correct.
+In this image, all the part of the human pose is showing green which means all the angles are matched and hence the pose is correct.
