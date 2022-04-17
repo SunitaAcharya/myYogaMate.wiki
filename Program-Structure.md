@@ -23,3 +23,4 @@ Here while comparing both the angles , when the angles doe not match with each o
 <img src="https://github.com/SunitaAcharya/myYogaMate/blob/main/image/correctPose1.png" width="800" height="400">
   </p>
 In this image, all the part of the human pose is showing green which means all the angles are matched and hence the pose is correct.
+We have also added a new window which is a guide for the user. This window describes about the yoga pose and how to do it. 
