@@ -2,7 +2,7 @@
 
 **Sunita Acharya**
 <br/>
-> Robotics <br/>
+> Robotics and Artificial Intelligence<br/>
 
 > Contribution:
 > * GitHub Management
@@ -12,6 +12,7 @@
 > * Project Documentation
 > * Revision Control
 > * Software Improvement
+> * Social Media handler
 
 **Yuan Zhang** 
 <br/>
@@ -23,6 +24,7 @@
 > * Debugging
 > * Project Documentation
 > * Track Bugs
+> * Unit Testing
 
 
 **Siyu Liu**
@@ -46,3 +48,4 @@ Shujun Wang
 > * Testing and Debugging
 > * Code Documentation
 > * Project Documentation
+> * Unit Testing
