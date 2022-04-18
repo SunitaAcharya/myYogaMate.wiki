@@ -20,9 +20,14 @@
 
 <br/> 
 Siyu Liu
+> Electronics and Electrical Engineering & Management<br/>
 <br/>
 
 > Contribution:
+> * Code Documentation
+> * Function realisation
+> * Code structure adjusting
+> * Project Documentation
 
 <br/> 
 Shujun Wang 
