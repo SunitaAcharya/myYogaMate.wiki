@@ -30,6 +30,7 @@
 > * Code Documentation
 > * Function realisation
 > * Code structure adjusting
+> * Debugging
 > * Project Documentation
 
 <br/> 
