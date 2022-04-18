@@ -11,6 +11,7 @@
 > * Debugging
 > * Project Documentation
 > * Revision Control
+> * Software Improvement
 
 **Yuan Zhang** 
 <br/>
@@ -42,3 +43,5 @@ Shujun Wang
 > Contribution:
 > * Track Bugs
 > * Testing and Debugging
+> * Code Documentation
+> * Project Documentation
