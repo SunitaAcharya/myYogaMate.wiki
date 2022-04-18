@@ -2,8 +2,11 @@
 
 **Sunita Acharya**
 <br/>
+> Robotics <br/>
 
 > Contribution:
+> * GitHub Management
+> * Code Documentation
 
 **Yuan Zhang** 
 <br/>
