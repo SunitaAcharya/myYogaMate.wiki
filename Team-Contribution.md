@@ -18,10 +18,10 @@
 > * Debugging
 > * Project Documentation
 
+
+**Siyu Liu**
 <br/> 
-Siyu Liu
 > Electronics and Electrical Engineering & Management<br/>
-<br/>
 
 > Contribution:
 > * Code Documentation
