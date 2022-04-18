@@ -19,8 +19,10 @@ pose_engine.cpp: It sets model information and input parameters for Tensor flow 
 <br/>
 Here, while comparing both the angles , when the angles does not match with each other, it shows red line on that particular part. The red line means the pose of that part is not correct. Hence the pose is incorrect.
 <br/>
+<br/>
   <p align="center">
 <img src="https://github.com/SunitaAcharya/myYogaMate/blob/main/image/correctPose1.png" width="800" height="400">
   </p>
+<br/>
 In this image, all the parts of the human pose are showing green, which means all the angles are matched, and hence the pose is correct.
 We have also added a new window which is a guide for the user. This window shows a detailed description of yoga poses and how to do these poses correctly.
