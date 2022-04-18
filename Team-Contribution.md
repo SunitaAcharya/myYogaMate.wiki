@@ -7,6 +7,7 @@
 > Contribution:
 > * GitHub Management
 > * Code Documentation
+> * Function realisation
 > * Debugging
 > * Project Documentation
 
