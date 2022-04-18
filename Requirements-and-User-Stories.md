@@ -1,6 +1,4 @@
 # Requirements
-<br/>
-<br/>
 1. HMI - Human Machine Interface must be included in the yoga pose project for users in order to control the developed My Yoga Mate program.
 <br/>
 2. Real-Time - The program should be operated in real-time to analyse the user's yoga pose and label the incorrect parts.
@@ -13,8 +11,6 @@
 # Use Case Diagrams
 
 <img src="https://github.com/SunitaAcharya/myYogaMate/blob/development/image/My Yoga Mate Use Case Diagram.jpeg" width="700" height="650">
-<br/>
-<br/>
 <br/>
 <br/>
 # User Stories
