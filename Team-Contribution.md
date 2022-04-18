@@ -12,6 +12,8 @@
 > Contribution:
 > * Code Documentation
 > * Function realisation
+> * Debugging
+> * Project Documentation
 
 <br/> 
 Siyu Liu
