@@ -7,6 +7,8 @@
 > Contribution:
 > * GitHub Management
 > * Code Documentation
+> * Debugging
+> * Project Documentation
 
 **Yuan Zhang** 
 <br/>
