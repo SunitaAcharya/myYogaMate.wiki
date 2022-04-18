@@ -1,4 +1,26 @@
-<br/> Sunita Acharya
-<br/> Yuan Zhang
-<br/> Siyu Liu
-<br/> Shujun Wang 
+<br/> 
+
+**Sunita Acharya**
+<br/>
+
+> Contribution:
+
+**Yuan Zhang** 
+<br/>
+> Electronics and Electrical Engineering & Management<br/>
+
+> Contribution:
+> * Code Documentation
+> * Function realisation
+
+<br/> 
+Siyu Liu
+<br/>
+
+> Contribution:
+
+<br/> 
+Shujun Wang 
+<br/>
+
+> Contribution:
