@@ -10,6 +10,7 @@
 > * Function realisation
 > * Debugging
 > * Project Documentation
+> * Revision control
 
 **Yuan Zhang** 
 <br/>
@@ -20,6 +21,7 @@
 > * Function realisation
 > * Debugging
 > * Project Documentation
+> * track bugs
 
 
 **Siyu Liu**
@@ -38,3 +40,4 @@ Shujun Wang
 <br/>
 
 > Contribution:
+> * track bugs
