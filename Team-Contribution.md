@@ -39,6 +39,7 @@
 <br/> 
 Shujun Wang 
 <br/>
+> Electronics and Electrical Engineering & Management<br/>
 
 > Contribution:
 > * Track Bugs
