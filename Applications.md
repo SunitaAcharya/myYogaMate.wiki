@@ -3,4 +3,4 @@ This project is based on human pose estimation. MyYogaMate is a very useful proj
 <img src="https://github.com/SunitaAcharya/myYogaMate/blob/main/image/framework.png" width="700" height="700">
 </p>
 
-Our program gives 80% accurate results as we have set precision up to 20% which means for our pose estimation, 20% error is neglected. The reason why we have set our error to 20% is because a person cannot stand with the exact same coordinates as with the image; even so we succeed at this, it is difficult for a person to maintain those exact coordinates for quite sometime in-front of the camera.
+Our program gives 82% accurate results as we have set precision up to 18% which means for our pose estimation, 18% error is neglected. The reason why we have set our error to 18% is because a person cannot stand with the exact same coordinates as with the image; even so we succeed at this, it is difficult for a person to maintain those exact coordinates for quite sometime in-front of the camera.
